@@ -8,7 +8,7 @@ export const site = {
     upwork: "https://www.upwork.com/freelancers/~010c610903c61fe4fc",
     linkedin: "https://www.linkedin.com/in/mian-ahmad-ai",
     github: "https://github.com/itx-Champion",
-    fiverr: "" as string,
+    fiverr: "https://www.fiverr.com/mianahmad121921" as string,
   },
 };
 

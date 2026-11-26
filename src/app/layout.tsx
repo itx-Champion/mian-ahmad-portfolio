@@ -73,7 +73,7 @@ const jsonLd = {
   email: `mailto:${site.email}`,
   image: `${site.url}/images/mian-ahmad.webp`,
   address: { "@type": "PostalAddress", addressLocality: "Okara", addressCountry: "PK" },
-  sameAs: [site.links.linkedin, site.links.github, site.links.upwork].filter(Boolean),
+  sameAs: [site.links.linkedin, site.links.github, site.links.upwork, site.links.fiverr].filter(Boolean),
   knowsAbout: ["AI agents", "Retrieval-augmented generation", "Model Context Protocol", "Next.js", "React", "Node.js", "MongoDB", "PostgreSQL", "Twilio", "Stripe"],
 };
 
