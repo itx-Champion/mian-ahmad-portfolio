@@ -101,12 +101,14 @@ export function Hero() {
             </span>
           </motion.div>
 
-          <motion.h1 {...fade(0.08)} className="display max-w-[1100px] text-[clamp(2.7rem,7.6vw,6.6rem)] text-white">
-            AI agents & SaaS
-            <br className="hidden sm:block" /> products that{" "}
-            <span className="serif-accent text-gradient pr-1 text-[1.08em] sm:whitespace-nowrap">
-              {typed}
-              <span className="ml-1 inline-block h-[0.78em] w-[0.42em] translate-y-[0.08em] bg-cyan/90 animate-blink align-baseline" />
+          <motion.h1 {...fade(0.08)} className="display w-full text-[clamp(1.55rem,7.4vw,2.6rem)] text-white sm:text-[clamp(2.6rem,7vw,6.6rem)]">
+            <span className="block whitespace-nowrap">AI agents & SaaS products</span>
+            <span className="block whitespace-nowrap">
+              that{" "}
+              <span className="serif-accent text-gradient pr-1 text-[1.08em]">
+                {typed}
+                <span className="ml-1 inline-block h-[0.78em] w-[0.42em] translate-y-[0.08em] bg-cyan/90 animate-blink align-baseline" />
+              </span>
             </span>
           </motion.h1>
 

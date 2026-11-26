@@ -23,7 +23,7 @@ export const nav = [
 export const heroWords = [
   "run your business.",
   "answer every call.",
-  "follow up on every lead.",
+  "never miss a lead.",
   "ship to production.",
 ];
 
