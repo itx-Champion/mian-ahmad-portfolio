@@ -20,9 +20,9 @@ export default async function Image() {
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", fontSize: 34, fontWeight: 700, fontFamily: "monospace" }}>
-          mian<span style={{ color: "#22d3ee" }}>.</span>ai
-          <span style={{ width: 16, height: 34, background: "#22d3ee", marginLeft: 8 }} />
+        <div style={{ display: "flex", alignItems: "center", fontSize: 34, fontWeight: 700, letterSpacing: -0.5 }}>
+          Muhammad Ahmad
+          <span style={{ width: 14, height: 32, background: "#22d3ee", marginLeft: 10 }} />
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 84, fontWeight: 700, letterSpacing: -3, lineHeight: 1 }}>AI agents & SaaS products</div>

@@ -40,7 +40,7 @@ export function Tunnel() {
   });
 
   return (
-    <section ref={ref} className="relative h-[300vh] bg-ink" aria-label="Built by Muhammad Ahmad (Mian)">
+    <section ref={ref} className="relative h-[300vh] bg-ink" aria-label="Built by Muhammad Ahmad">
       <div className="sticky top-0 h-screen overflow-hidden">
         <div className="absolute inset-0 [perspective:900px] [perspective-origin:50%_50%]">
           <motion.div className="absolute left-1/2 top-1/2 [transform-style:preserve-3d]" style={{ z }}>
@@ -59,9 +59,10 @@ export function Tunnel() {
 
         <motion.div style={{ opacity: titleOpacity, scale: titleScale }} className="absolute inset-0 flex flex-col items-center justify-center px-5 text-center">
           <span className="serif-accent text-[clamp(2.4rem,5vw,4.4rem)] text-white/90">Built by</span>
-          <span className="mt-1 flex items-center font-mono text-[clamp(4rem,14vw,11rem)] font-bold leading-none tracking-tight text-white">
-            mian<span className="text-cyan">.</span>ai
-            <span className="ml-2 inline-block h-[0.8em] w-[0.42em] bg-cyan animate-blink" />
+          <span className="mt-2 flex items-center whitespace-nowrap font-display text-[clamp(3.4rem,13vw,5rem)] font-bold leading-none tracking-[-0.045em] text-white sm:text-[clamp(3.6rem,9.4vw,9rem)]">
+            <span className="hidden sm:inline">Muhammad Ahmad</span>
+            <span className="sm:hidden">M. Ahmad</span>
+            <span className="ml-2 inline-block h-[0.72em] w-[0.34em] bg-cyan animate-blink" />
           </span>
           <p className="mt-6 max-w-[520px] text-[16px] text-white/65">SaaS platforms, AI agents, voice AI and automations, live and in use.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-2.5">

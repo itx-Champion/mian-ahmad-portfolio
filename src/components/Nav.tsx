@@ -6,9 +6,10 @@ import { nav, site } from "@/lib/data";
 
 export function Logo() {
   return (
-    <a href="#top" className="group flex items-center font-mono text-[17px] font-semibold tracking-tight text-white" aria-label="Muhammad Ahmad, home">
-      mian<span className="text-cyan">.</span>ai
-      <span className="ml-1 inline-block h-[18px] w-[9px] translate-y-[1px] bg-cyan animate-blink" />
+    <a href="#top" className="group flex items-center whitespace-nowrap font-display text-[18px] font-semibold tracking-[-0.02em] text-white" aria-label="Muhammad Ahmad, home">
+      <span className="hidden lg:inline">Muhammad Ahmad</span>
+      <span className="lg:hidden">M. Ahmad</span>
+      <span className="ml-1.5 inline-block h-[18px] w-[8px] bg-cyan animate-blink" />
     </a>
   );
 }
@@ -32,9 +33,9 @@ export function Nav() {
     >
       <div className="mx-auto flex h-[68px] max-w-[1400px] items-center justify-between px-5 sm:px-8">
         <Logo />
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-5 md:flex lg:gap-8" aria-label="Primary">
           {nav.map((n) => (
-            <a key={n.href} href={n.href} className="text-[15px] font-medium text-white/75 transition-colors hover:text-white">
+            <a key={n.href} href={n.href} className="text-[14px] font-medium text-white/75 transition-colors hover:text-white lg:text-[15px]">
               {n.label}
             </a>
           ))}

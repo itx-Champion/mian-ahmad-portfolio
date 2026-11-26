@@ -25,7 +25,7 @@ function WorkflowCard({ a, i }: { a: Automation; i: number }) {
           </div>
           <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[12px] text-white/60">
             {a.source === "Automation I build" ? "Built by " : ""}
-            <span className="font-mono font-semibold text-white">{a.source === "Automation I build" ? "mian" : a.source}</span>
+            <span className="font-mono font-semibold text-white">{a.source === "Automation I build" ? "M. Ahmad" : a.source}</span>
           </span>
         </div>
         <h3 className="mt-5 text-[22px] font-semibold leading-tight tracking-tight text-white">{a.title}</h3>

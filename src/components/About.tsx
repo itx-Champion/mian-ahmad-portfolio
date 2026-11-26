@@ -35,7 +35,6 @@ export function About() {
         <div>
           <Reveal>
             <h2 className="display text-[clamp(2.8rem,6.4vw,5.4rem)]">Hi, I&apos;m Muhammad Ahmad.</h2>
-            <p className="mt-2 font-mono text-[13px] uppercase tracking-[0.16em] text-black/45">Most people call me Mian</p>
             <p className="serif-accent mt-2 text-[clamp(2.2rem,5vw,4.2rem)] leading-[1.02] text-black/55">I turn ideas into AI products that ship.</p>
           </Reveal>
           <Reveal delay={0.08}>
