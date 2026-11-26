@@ -91,6 +91,7 @@ export function Contact() {
     { label: "LinkedIn", href: site.links.linkedin, icon: <LinkedInIcon className="h-4 w-4" /> },
     { label: "GitHub", href: site.links.github, icon: <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden><path d={siGithub.path} /></svg> },
     ...(site.links.fiverr ? [{ label: "Fiverr", href: site.links.fiverr, icon: <span className="text-[13px] font-bold">fi</span> }] : []),
+    { label: "CV", href: "/cv", icon: <span className="text-[12px] font-bold">CV</span> },
   ];
 
   return (
