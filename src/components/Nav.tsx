@@ -6,7 +6,7 @@ import { nav, site } from "@/lib/data";
 
 export function Logo() {
   return (
-    <a href="#top" className="group flex items-center font-mono text-[17px] font-semibold tracking-tight text-white" aria-label="Mian Ahmad, home">
+    <a href="#top" className="group flex items-center font-mono text-[17px] font-semibold tracking-tight text-white" aria-label="Muhammad Ahmad, home">
       mian<span className="text-cyan">.</span>ai
       <span className="ml-1 inline-block h-[18px] w-[9px] translate-y-[1px] bg-cyan animate-blink" />
     </a>

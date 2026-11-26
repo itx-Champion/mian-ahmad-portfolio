@@ -1,5 +1,5 @@
 export const site = {
-  name: "Mian Ahmad",
+  name: "Muhammad Ahmad",
   role: "AI Engineer & Full-Stack Developer",
   url: "https://mian-ahmad.vercel.app",
   email: "ahmadsharif965@gmail.com",

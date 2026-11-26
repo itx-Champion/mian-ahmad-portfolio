@@ -22,7 +22,7 @@ export function About() {
       <div className="mx-auto grid max-w-[1300px] items-start gap-14 px-5 lg:grid-cols-[0.8fr_1.2fr]">
         <Reveal>
           <div className="relative mx-auto aspect-[4/5] w-full max-w-[460px] overflow-hidden rounded-[28px] bg-[#0b1020] shadow-[0_40px_90px_-40px_rgba(0,0,0,0.55)]">
-            <Image src="/images/mian-ahmad.webp" alt="Portrait of Mian Ahmad" fill sizes="(max-width: 1024px) 90vw, 460px" className="object-cover object-top" />
+            <Image src="/images/mian-ahmad.webp" alt="Portrait of Muhammad Ahmad" fill sizes="(max-width: 1024px) 90vw, 460px" className="object-cover object-top" />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-6">
               <div className="text-[20px] font-semibold text-white">{site.name}</div>
               <div className="text-[14px] text-white/70">{site.role}</div>
@@ -34,7 +34,8 @@ export function About() {
         </Reveal>
         <div>
           <Reveal>
-            <h2 className="display text-[clamp(2.8rem,6.4vw,5.4rem)]">Hi, I&apos;m Mian Ahmad.</h2>
+            <h2 className="display text-[clamp(2.8rem,6.4vw,5.4rem)]">Hi, I&apos;m Muhammad Ahmad.</h2>
+            <p className="mt-2 font-mono text-[13px] uppercase tracking-[0.16em] text-black/45">Most people call me Mian</p>
             <p className="serif-accent mt-2 text-[clamp(2.2rem,5vw,4.2rem)] leading-[1.02] text-black/55">I turn ideas into AI products that ship.</p>
           </Reveal>
           <Reveal delay={0.08}>

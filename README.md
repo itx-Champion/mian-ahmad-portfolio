@@ -1,6 +1,6 @@
-# Mian Ahmad — Portfolio
+# Muhammad Ahmad — Portfolio
 
-Personal portfolio of **Mian Ahmad**, AI Engineer & Full-Stack Developer: AI agents, RAG, MCP servers, voice AI and multi-tenant SaaS.
+Personal portfolio of **Muhammad Ahmad**, AI Engineer & Full-Stack Developer: AI agents, RAG, MCP servers, voice AI and multi-tenant SaaS.
 
 **Live:** https://mian-ahmad.vercel.app
 

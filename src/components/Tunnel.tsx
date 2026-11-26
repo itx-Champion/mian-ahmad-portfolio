@@ -40,7 +40,7 @@ export function Tunnel() {
   });
 
   return (
-    <section ref={ref} className="relative h-[300vh] bg-ink" aria-label="Built by Mian">
+    <section ref={ref} className="relative h-[300vh] bg-ink" aria-label="Built by Muhammad Ahmad (Mian)">
       <div className="sticky top-0 h-screen overflow-hidden">
         <div className="absolute inset-0 [perspective:900px] [perspective-origin:50%_50%]">
           <motion.div className="absolute left-1/2 top-1/2 [transform-style:preserve-3d]" style={{ z }}>

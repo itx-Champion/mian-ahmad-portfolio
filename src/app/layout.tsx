@@ -15,7 +15,7 @@ const instrument = Instrument_Serif({
 const jetbrains = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"], display: "swap" });
 
 const description =
-  "Mian Ahmad builds AI agents, RAG assistants, MCP servers, voice AI and multi-tenant SaaS with Next.js, React and Node.js. Available for freelance projects worldwide.";
+  "Muhammad Ahmad builds AI agents, RAG assistants, MCP servers, voice AI and multi-tenant SaaS with Next.js, React and Node.js. Available for freelance projects worldwide.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -37,6 +37,8 @@ export const metadata: Metadata = {
     "GoHighLevel",
     "Twilio",
     "freelance developer",
+    "Muhammad Ahmad",
+    "Mian Ahmad",
   ],
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
@@ -65,6 +67,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: site.name,
+  alternateName: ["Mian Ahmad", "Mian Muhammad Ahmad"],
   jobTitle: site.role,
   url: site.url,
   email: `mailto:${site.email}`,

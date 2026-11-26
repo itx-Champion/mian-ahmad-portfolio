@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Mian Ahmad, AI Engineer & Full-Stack Developer";
+export const alt = "Muhammad Ahmad, AI Engineer & Full-Stack Developer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,7 +28,7 @@ export default async function Image() {
           <div style={{ fontSize: 84, fontWeight: 700, letterSpacing: -3, lineHeight: 1 }}>AI agents & SaaS products</div>
           <div style={{ fontSize: 84, fontWeight: 700, letterSpacing: -3, lineHeight: 1.05, color: "#a5b4fc" }}>that run your business.</div>
           <div style={{ marginTop: 28, fontSize: 30, color: "rgba(255,255,255,0.7)" }}>
-            Mian Ahmad · AI Engineer & Full-Stack Developer
+            Muhammad Ahmad · AI Engineer & Full-Stack Developer
           </div>
         </div>
         <div style={{ display: "flex", gap: 14, fontSize: 22, color: "rgba(255,255,255,0.6)" }}>

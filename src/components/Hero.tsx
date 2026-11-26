@@ -88,7 +88,7 @@ export function Hero() {
         <div className="relative z-10 mx-auto flex max-w-[1200px] flex-col items-center px-5 pb-10 pt-20 text-center sm:pt-28">
           <motion.div {...fade(0)} className="mb-8 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[0.04] py-1.5 pl-1.5 pr-4 backdrop-blur">
             <span className="relative h-8 w-8 overflow-hidden rounded-full ring-1 ring-white/20">
-              <Image src="/images/mian-ahmad.webp" alt="Mian Ahmad" fill sizes="32px" className="object-cover object-top" priority />
+              <Image src="/images/mian-ahmad.webp" alt="Muhammad Ahmad" fill sizes="32px" className="object-cover object-top" priority />
             </span>
             <span className="text-[13px] font-semibold text-white">{site.name}</span>
             <span className="hidden text-[13px] text-white/55 sm:inline">AI Engineer & Full-Stack Developer</span>
