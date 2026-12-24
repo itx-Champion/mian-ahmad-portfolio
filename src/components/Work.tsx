@@ -191,7 +191,7 @@ function ProjectCard({ p, i }: { p: Project; i: number }) {
             <div className="mt-auto flex flex-wrap items-center gap-3 pt-8">
               {p.live && (
                 <a href={p.live} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-[14.5px] font-semibold text-ink transition hover:bg-cyan">
-                  Visit live site <ArrowUpRight size={16} />
+                  {p.liveLabel ?? "Visit live site"} <ArrowUpRight size={16} />
                 </a>
               )}
               {p.code && (

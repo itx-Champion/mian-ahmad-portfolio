@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-/** Ava's face: a robot that blinks and bobs, inside a slowly turning ring of light. Set the size with a class. */
+/** Sophia's face: a robot that blinks and bobs, inside a slowly turning ring of light. Set the size with a class. */
 export function Robot({ className = "h-11 w-11" }: { className?: string }) {
   const id = useId();
   return (

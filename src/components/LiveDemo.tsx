@@ -1,4 +1,4 @@
-import { ArrowRight, AudioLines, CalendarCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, AudioLines, CalendarCheck } from "lucide-react";
 import { assistant } from "@/lib/data";
 import { AskAssistant } from "./Assistant";
 import { Eyebrow, Reveal, StepIcon } from "./ui";
@@ -40,9 +40,14 @@ export function LiveDemo() {
                 </li>
               ))}
             </ol>
-            <a href="#contact" className="mt-5 inline-flex items-center gap-1.5 text-[14px] font-medium text-white/70 transition hover:text-white">
-              Want one for your business? <ArrowRight size={15} />
-            </a>
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2.5 text-[14px] font-medium text-white/70">
+              <a href={`${assistant.app}/demo?next=/receptionist`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 transition hover:text-white">
+                See where the lead lands <ArrowUpRight size={15} />
+              </a>
+              <a href="#contact" className="inline-flex items-center gap-1.5 transition hover:text-white">
+                Want one for your business? <ArrowRight size={15} />
+              </a>
+            </div>
           </Reveal>
         </div>
       </div>

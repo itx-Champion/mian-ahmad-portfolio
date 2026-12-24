@@ -158,7 +158,7 @@ function remember() {
   } catch {}
 }
 
-/** What Ava says a moment after the page opens: once per visit, and never after the visitor opened or closed her. */
+/** What Sophia says a moment after the page opens: once per visit, and never after the visitor opened or closed her. */
 function Greeting({ opened }: { opened: boolean }) {
   const [step, setStep] = useState<"no" | "typing" | "said">("no");
   const reduce = useReducedMotion();

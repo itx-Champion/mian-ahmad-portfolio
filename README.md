@@ -20,7 +20,7 @@ Content lives in `src/lib/data.ts`.
 
 ## Live AI receptionist
 
-`Assistant.tsx` shows Ava, my own AI receptionist, in a panel: visitors talk or type, and I get a lead in LeadPilot and an email. The page loads nothing of it until the first click. For local work, point `NEXT_PUBLIC_ASSISTANT_APP` at a local LeadPilot.
+`Assistant.tsx` shows Sophia, my own AI receptionist, in a panel: visitors talk or type, and I get a lead in LeadPilot and an email. The page loads nothing of it until the first click. For local work, point `NEXT_PUBLIC_ASSISTANT_APP` at a local LeadPilot.
 
 ## Develop
 

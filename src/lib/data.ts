@@ -14,12 +14,12 @@ export const site = {
 
 /** The live AI receptionist. It runs in my LeadPilot app, which also stores the leads and sends me the email. */
 export const assistant = {
-  name: "Ava",
+  name: "Sophia",
   app: process.env.NEXT_PUBLIC_ASSISTANT_APP || "https://leadpilot-six-rouge.vercel.app",
   slug: "mian-ahmad",
   steps: [
     { icon: "message", label: "You talk or type", detail: "Your voice is turned into text in seconds" },
-    { icon: "bot", label: "Ava answers", detail: "Only from facts and prices I gave her" },
+    { icon: "bot", label: "Sophia answers", detail: "Only from facts and prices I gave her" },
     { icon: "check", label: "She finds out what you need", detail: "Project, budget, timeline and how to reach you" },
     { icon: "database", label: "A lead lands in my CRM", detail: "With a summary, the transcript and a reply task" },
     { icon: "bell", label: "I get an email right away", detail: "So you hear back from me, not from a bot" },
@@ -251,6 +251,8 @@ export type Project = {
   checks: string[];
   stack: string[];
   live?: string;
+  /** The text of the live button, when it opens more than a website. */
+  liveLabel?: string;
   code?: string;
   note?: string;
   gallery?: { label: string; src: string }[];
@@ -284,8 +286,33 @@ export const projects: Project[] = [
     theme: "from-[#0b1424] to-[#0a0f1c]",
   },
   {
-    slug: "savora",
+    slug: "leadpilot",
     index: "02",
+    category: "AI CRM · I run my own work on it",
+    name: "LeadPilot",
+    tagline: "The system behind the assistant on this page",
+    body: "I built it for myself and use it every day. An AI receptionist talks to visitors and saves them as leads. They book a call, and we meet by video or audio in the browser. Replies from my Gmail land next to the right lead, and AI agents tell me by chat or voice who needs an answer.",
+    checks: [
+      "AI receptionist that turns a talk into a lead",
+      "Booking page with video and audio calls",
+      "Gmail inbox matched to leads and jobs",
+      "Voice and chat agents that ask before they change anything",
+    ],
+    stack: ["Next.js 16", "TypeScript", "Postgres", "Drizzle", "LiveKit", "Groq", "Gmail API"],
+    live: "https://leadpilot-six-rouge.vercel.app/demo",
+    liveLabel: "Open the live demo",
+    note: "No sign-up · demo data is fictional",
+    gallery: [
+      { label: "Today", src: "/images/projects/leadpilot-today.webp" },
+      { label: "AI receptionist", src: "/images/projects/leadpilot-receptionist.webp" },
+      { label: "Meetings", src: "/images/projects/leadpilot-meetings.webp" },
+      { label: "Inbox", src: "/images/projects/leadpilot-inbox.webp" },
+    ],
+    theme: "from-[#07162a] to-[#070c18]",
+  },
+  {
+    slug: "savora",
+    index: "03",
     category: "Restaurant OS · AI copilot",
     name: "Savora",
     tagline: "Run the whole restaurant from one place",
@@ -303,7 +330,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lumora",
-    index: "03",
+    index: "04",
     category: "AI agent · CRM · Help desk",
     name: "Lumora",
     tagline: "Your company's knowledge, answered by AI",
@@ -320,7 +347,7 @@ export const projects: Project[] = [
   },
   {
     slug: "judiciary",
-    index: "04",
+    index: "05",
     category: "Government · Case filing",
     name: "Judiciary of The Bahamas",
     tagline: "Online case filing for the courts",
@@ -332,7 +359,7 @@ export const projects: Project[] = [
   },
   {
     slug: "voice-agents",
-    index: "05",
+    index: "06",
     category: "Voice AI · GoHighLevel",
     name: "AI Voice Agents",
     tagline: "Calls answered and appointments booked, day or night",
@@ -344,7 +371,7 @@ export const projects: Project[] = [
   },
   {
     slug: "cyber",
-    index: "06",
+    index: "07",
     category: "E-commerce",
     name: "Cyber",
     tagline: "A production-style electronics storefront",
@@ -363,6 +390,7 @@ export const projects: Project[] = [
 
 export const tunnelShots = [
   "/images/projects/cooper-dashboard.webp",
+  "/images/projects/leadpilot-today.webp",
   "/images/projects/savora-hero.webp",
   "/images/projects/lumora-hero.webp",
   "/images/projects/cooper-calls.webp",
