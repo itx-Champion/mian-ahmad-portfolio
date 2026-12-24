@@ -1,4 +1,4 @@
-import { ArrowRight, AudioLines } from "lucide-react";
+import { ArrowRight, AudioLines, CalendarCheck } from "lucide-react";
 import { assistant } from "@/lib/data";
 import { AskAssistant } from "./Assistant";
 import { Eyebrow, Reveal, StepIcon } from "./ui";
@@ -14,11 +14,14 @@ export function LiveDemo() {
               Don&apos;t read about it. <span className="serif-accent text-gradient pr-1">Talk to it.</span>
             </h2>
             <p className="mt-6 max-w-[540px] text-[17px] leading-relaxed text-white/65">
-              {assistant.name} is the AI receptionist I built for myself. Ask what I do, what it costs or whether I can help with your project, by voice or in writing. I get your message and reply personally.
+              {assistant.name} is the AI receptionist I built for myself. Ask what I do, what it costs or whether I can help with your project, by voice or in writing. Or pick a time and meet me on a free video or audio call.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-x-5 gap-y-3">
               <AskAssistant className="inline-flex h-12 items-center gap-2.5 rounded-lg bg-white px-7 text-[15px] font-semibold text-ink transition hover:bg-cyan">
                 <AudioLines size={17} /> Talk to {assistant.name}
+              </AskAssistant>
+              <AskAssistant tab="book" className="inline-flex h-12 items-center gap-2.5 rounded-lg border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/60">
+                <CalendarCheck size={17} /> Book a call
               </AskAssistant>
               <span className="text-[14px] text-white/50">No sign-up. Works in your browser.</span>
             </div>

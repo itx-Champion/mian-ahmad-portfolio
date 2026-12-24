@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { nav, site } from "@/lib/data";
+import { nav } from "@/lib/data";
+import { AskAssistant } from "./Assistant";
 
 export function Logo() {
   return (
@@ -41,12 +42,9 @@ export function Nav() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <a
-            href={`mailto:${site.email}?subject=Project%20inquiry`}
-            className="hidden rounded-lg bg-white px-4 py-2.5 text-[14px] font-semibold text-ink transition hover:bg-cyan sm:inline-flex"
-          >
-            Start a project
-          </a>
+          <AskAssistant tab="book" className="hidden rounded-lg bg-white px-4 py-2.5 text-[14px] font-semibold text-ink transition hover:bg-cyan sm:inline-flex">
+            Book a call
+          </AskAssistant>
           <button
             type="button"
             className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 text-white md:hidden"
@@ -65,12 +63,9 @@ export function Nav() {
               {n.label}
             </a>
           ))}
-          <a
-            href={`mailto:${site.email}?subject=Project%20inquiry`}
-            className="mt-3 inline-flex rounded-lg bg-white px-4 py-2.5 text-[14px] font-semibold text-ink"
-          >
-            Start a project
-          </a>
+          <AskAssistant tab="book" onClick={() => setOpen(false)} className="mt-3 inline-flex rounded-lg bg-white px-4 py-2.5 text-[14px] font-semibold text-ink">
+            Book a call
+          </AskAssistant>
         </div>
       )}
     </header>

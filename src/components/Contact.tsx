@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { AudioLines, Check, Copy, Mail } from "lucide-react";
+import { AudioLines, CalendarCheck, Check, Copy, Mail } from "lucide-react";
 import { siGithub } from "simple-icons";
 import { assistant, site } from "@/lib/data";
 import { AskAssistant } from "./Assistant";
@@ -111,8 +111,11 @@ export function Contact() {
           </p>
         </Reveal>
         <Reveal delay={0.16}>
-          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <a href={`mailto:${site.email}?subject=Project%20inquiry`} className="inline-flex h-12 items-center gap-2 rounded-lg bg-white px-7 text-[15px] font-semibold text-ink transition hover:bg-cyan">
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
+            <AskAssistant tab="book" className="inline-flex h-12 items-center gap-2 rounded-lg bg-white px-7 text-[15px] font-semibold text-ink transition hover:bg-cyan">
+              <CalendarCheck size={16} /> Book a call
+            </AskAssistant>
+            <a href={`mailto:${site.email}?subject=Project%20inquiry`} className="inline-flex h-12 items-center gap-2 rounded-lg border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/60">
               <Mail size={16} /> Email me
             </a>
             <button onClick={copy} className="inline-flex h-12 items-center gap-2 rounded-lg border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/60">
