@@ -14,9 +14,13 @@ Personal portfolio of **Muhammad Ahmad**, AI Engineer & Full-Stack Developer: AI
 
 ## Sections
 
-Hero with 3D network and project carousel · Highlights · Services · Automations · Tech stack · 3D "Built by" tunnel · Selected work (CooperBuild, Savora, Lumora, Judiciary of The Bahamas, AI Voice Agents, Cyber) · Experience · About · Contact
+Hero with 3D network and project carousel · Highlights · Live demo (AI receptionist) · Services · Automations · Tech stack · 3D "Built by" tunnel · Selected work (CooperBuild, Savora, Lumora, Judiciary of The Bahamas, AI Voice Agents, Cyber) · Experience · About · Contact
 
 Content lives in `src/lib/data.ts`.
+
+## Live AI receptionist
+
+`Assistant.tsx` shows Ava, my own AI receptionist, in a panel: visitors talk or type, and I get a lead in LeadPilot and an email. The page loads nothing of it until the first click. For local work, point `NEXT_PUBLIC_ASSISTANT_APP` at a local LeadPilot.
 
 ## Develop
 

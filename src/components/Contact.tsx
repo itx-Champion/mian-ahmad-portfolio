@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Check, Copy, Mail } from "lucide-react";
+import { AudioLines, Check, Copy, Mail } from "lucide-react";
 import { siGithub } from "simple-icons";
-import { site } from "@/lib/data";
+import { assistant, site } from "@/lib/data";
+import { AskAssistant } from "./Assistant";
 import { LinkedInIcon, Reveal, UpworkIcon } from "./ui";
 
 function ParticleGlobe() {
@@ -118,6 +119,9 @@ export function Contact() {
               {copied ? <Check size={16} className="text-mint" /> : <Copy size={16} />}
               {copied ? "Copied!" : site.email}
             </button>
+            <AskAssistant className="inline-flex h-12 items-center gap-2 rounded-lg border border-white/25 px-6 text-[15px] font-semibold text-white transition hover:border-white/60">
+              <AudioLines size={16} /> Talk to {assistant.name}
+            </AskAssistant>
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             {socials.map((s) => (

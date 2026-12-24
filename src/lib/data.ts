@@ -12,7 +12,22 @@ export const site = {
   },
 };
 
+/** The live AI receptionist. It runs in my LeadPilot app, which also stores the leads and sends me the email. */
+export const assistant = {
+  name: "Ava",
+  app: process.env.NEXT_PUBLIC_ASSISTANT_APP || "https://leadpilot-six-rouge.vercel.app",
+  slug: "mian-ahmad",
+  steps: [
+    { icon: "message", label: "You talk or type", detail: "Your voice is turned into text in seconds" },
+    { icon: "bot", label: "Ava answers", detail: "Only from facts and prices I gave her" },
+    { icon: "check", label: "She finds out what you need", detail: "Project, budget, timeline and how to reach you" },
+    { icon: "database", label: "A lead lands in my CRM", detail: "With a summary, the transcript and a reply task" },
+    { icon: "bell", label: "I get an email right away", detail: "So you hear back from me, not from a bot" },
+  ],
+};
+
 export const nav = [
+  { label: "Live demo", href: "#demo" },
   { label: "Work", href: "#work" },
   { label: "Automation", href: "#automation" },
   { label: "Services", href: "#services" },
