@@ -85,6 +85,9 @@ export function readDates(text: string): { bought: string | null; delivered: str
   return { bought, delivered };
 }
 
+/** The receipt reader finds the shop "Ember" inside "December" when it does not know the store, so months go out short. */
+export const shortMonths = (text: string) => text.replace(/\b(sep|nov|dec)t?ember\b(?=,?\s+\d)/gi, "$1");
+
 /** "Total" at the end of a receipt is a sum, not something that was bought. */
 export const isSum = (name: string) => /^((grand|order|sub|basket|net)[ -]?)?total( (due|paid|amount))?\s*:?$/i.test(name.trim());
 const clean = (name: string) => name.replace(/^\d+\s*x\s+/i, "").trim();
@@ -122,7 +125,7 @@ export async function checkReceipt(input: { text: string; purchaseDate: string |
   const dates = readDates(input.text);
   const bought = input.purchaseDate ?? dates.bought;
   const parsed = await callTool<Parsed>("parse_receipt", {
-    text: input.text,
+    text: shortMonths(input.text),
     member: input.member,
     ...(bought && { purchase_date: bought }),
     ...(dates.delivered && { delivery_date: dates.delivered }),
